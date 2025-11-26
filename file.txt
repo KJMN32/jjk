@@ -1,0 +1,7 @@
+this is the experiment text file >file.txt
+
+
+git init
+
+
+echo this is the experiment text file 
